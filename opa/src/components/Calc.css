@@ -1,0 +1,118 @@
+.calculadora-container {
+    background: #2c3e50;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 280px;
+    margin: 50px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    border: 2px solid #34495e;
+}
+
+h1 {
+    text-align: center;
+    color: #ecf0f1;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-family: 'Arial', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+input {
+    width: 100%;
+    height: 70px;
+    font-size: 32px;
+    text-align: right;
+    padding: 0 20px;
+    border: none;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    background: #34495e;
+    color: #ecf0f1;
+    outline: none;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+    font-weight: bold;
+}
+
+input:focus {
+    background: #3d566e;
+}
+
+.botoes-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+button {
+    height: 65px;
+    font-size: 22px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Botões de números */
+.numbers button {
+    background: linear-gradient(145deg, #3498db, #2980b9);
+    color: white;
+}
+
+.numbers button:hover {
+    background: linear-gradient(145deg, #3ca0db, #2c89c9);
+}
+
+/* Botões de operadores */
+button[id='/'],
+button[id='*'],
+button[id='-'],
+button[id='+'] {
+    background: linear-gradient(145deg, #e74c3c, #c0392b);
+    color: white;
+    font-size: 24px;
+}
+
+button[id='/']:hover,
+button[id='*']:hover,
+button[id='-']:hover,
+button[id='+']:hover {
+    background: linear-gradient(145deg, #ec7063, #d35400);
+}
+
+/* Responsividade */
+@media (max-width: 400px) {
+    .calculadora-container {
+        max-width: 250px;
+        padding: 20px;
+    }
+    
+    input {
+        height: 60px;
+        font-size: 28px;
+    }
+    
+    button {
+        height: 55px;
+        font-size: 20px;
+    }
+}
